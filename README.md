@@ -1,6 +1,6 @@
 # TurboFlow Trading Referral Page
 
-English landing page for GitHub Pages / Vercel deployment.
+Redesigned English landing page for GitHub Pages / Vercel deployment.
 
 ## Repo name suggestion
 turboflow-trading-referral-en
@@ -12,5 +12,12 @@ English landing page for TurboFlow Trading referral code 7J9I6U.
 - Code: 7J9I6U
 - Link: https://turboflow.xyz/join/?r=7J9I6U
 
-## Notes
-Replace example.vercel.app with your real deployment URL after publishing.
+## Live URL
+https://turboflow-trading-referral-en.vercel.app/
+
+## Design note
+This version uses a different visual direction:
+- deep navy background
+- purple / cyan accent colors
+- glassmorphism-style cards
+- cleaner editorial layout
